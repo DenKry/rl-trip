@@ -1,4 +1,4 @@
-# Reinforcement Learning (for optimal trip planning)
+# Reinforcement learning (for optimal trip planning)
 
 A comparative study of three algorithms for finding the best route through European cities while maximising interest scores under time and budget constraints.
 
@@ -17,13 +17,13 @@ Given a network of European cities with interest scores and flight connections, 
 
 ## Algorithms
 
-### 1. Random Selection
+### 1. Random selection
 Baseline approach that randomly selects valid routes. No training required.
 
-### 2. Greedy Algorithm
+### 2. Greedy algorithm
 Selects the route to the highest-scoring unvisited city at each step. Simple but effective heuristic.
 
-### 3. Q-Learning (Reinforcement Learning)
+### 3. Q-learning
 - Model-free RL algorithm learning optimal decisions through experience
 - Uses derived features (remaining time/budget, scores) instead of city names for generalisation
 - Training: 5000 episodes with epsilon-greedy exploration
